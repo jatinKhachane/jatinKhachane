@@ -10,7 +10,7 @@ Hi, I'm Jatin Khachane, currently, I'm a Senior Software Engineer at 🙍🏽‍
 <img align="right" height="0" width="300" alt="GIF" src="https://miro.medium.com/max/1360/1*IRGHmiGsa16stedQvIaZfw.gif" />
 
 🎓 &nbsp;I'm currently with working at Oracle as Software Engineer.
-💡 &nbsp;Technologies I Worked with JavaScript, C++, Python
+💡 &nbsp;Technologies I Worked with JavaScript, C++, Python.
 💡 &nbsp;Exploring new Agentic AI development skills LLM, RAG, Langchain, Multi Agent systems.
 
 <!---
